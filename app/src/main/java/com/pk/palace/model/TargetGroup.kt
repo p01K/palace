@@ -10,5 +10,6 @@ enum class TargetGroup {
     CHEST,
     BACK,
     TRAPS,
-    SHOULDERS
+    SHOULDERS,
+    CALVES
 }

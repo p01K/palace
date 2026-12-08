@@ -13,6 +13,7 @@ fun TargetGroup.toDrawable(): Int {
         TargetGroup.HAMSTRINGS -> R.drawable.hamstrings_icon
         TargetGroup.QUADS -> R.drawable.quads_icon_transparent
         TargetGroup.CHEST -> TODO()
+        TargetGroup.CALVES -> TODO()
         TargetGroup.SHOULDERS -> R.drawable.shoulders_icon_transparent
         else -> TODO()
     }
