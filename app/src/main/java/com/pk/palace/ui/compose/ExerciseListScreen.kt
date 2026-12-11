@@ -1,19 +1,10 @@
 package com.pk.palace.ui.compose
 
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Add
-import androidx.compose.material3.FloatingActionButton
-import androidx.compose.material3.Icon
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -25,34 +16,9 @@ import com.pk.palace.ui.viewmodel.ExerciseViewModel
 @Composable
 fun ExerciseListScreen(
     viewModel: ExerciseViewModel,
-    onItemSelected: (String) -> Unit,
-    onAddExerciseClick: () -> Unit = {}
+    onItemSelected: (String) -> Unit
 ) {
-    Scaffold(
-        floatingActionButton = {
-            FloatingActionButton(
-                onClick = onAddExerciseClick,
-                containerColor = MaterialTheme.colorScheme.primary,
-                contentColor = MaterialTheme.colorScheme.onPrimary,
-                shape = CircleShape
-            ) {
-                Icon(
-                    imageVector = Icons.Default.Add,
-                    contentDescription = "Add Exercise",
-                    modifier = Modifier.size(28.dp)
-                )
-            }
-        }
-    ) { padding ->
-        Box(
-            modifier = Modifier
-                .fillMaxSize()
-                .padding(padding)
-        ) {
-            ExerciseList(viewModel, onItemSelected)
-        }
-
-    }
+    ExerciseList(viewModel, onItemSelected)
 }
 
 @Composable
@@ -60,7 +26,6 @@ fun ExerciseList(
     viewModel: ExerciseViewModel = viewModel(),
     onItemSelected: (String) -> Unit = {}
 ) {
-
     val notes by viewModel.exercises.collectAsState()
 
     Column(

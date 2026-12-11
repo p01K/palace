@@ -4,5 +4,5 @@ enum class ExerciseCategory {
     STRENGTH,
     MOBILITY,
     WARMUP,
-    ISOMETRIC
+
 }
