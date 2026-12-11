@@ -13,7 +13,7 @@ fun TargetGroup.toDrawable(): Int {
         TargetGroup.HAMSTRINGS -> R.drawable.hamstrings_icon
         TargetGroup.QUADS -> R.drawable.quads_icon_transparent
         TargetGroup.CHEST -> TODO()
-        TargetGroup.CALVES -> TODO()
+        TargetGroup.CALVES -> R.drawable.calves_icon
         TargetGroup.SHOULDERS -> R.drawable.shoulders_icon_transparent
         else -> TODO()
     }
@@ -28,4 +28,10 @@ fun ExerciseCategory.toDrawable(): Int {
     }
 }
 
+fun ExerciseCategory.displayName(): String = when(this) {
+    ExerciseCategory.STRENGTH -> "Strength"
+    ExerciseCategory.MOBILITY -> "Mobility"
+    ExerciseCategory.WARMUP -> "Warmup"
+}
 
+fun TargetGroup.displayName(): String = name.lowercase().replaceFirstChar { it.uppercase() }

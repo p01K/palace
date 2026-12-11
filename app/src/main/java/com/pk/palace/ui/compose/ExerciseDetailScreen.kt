@@ -49,6 +49,7 @@ import com.pk.palace.model.Text
 import com.pk.palace.ui.util.ImageLoaderProvider
 import com.pk.palace.ui.viewmodel.ExerciseViewModel
 import kotlinx.coroutines.delay
+import kotlin.time.Duration.Companion.milliseconds
 
 @Composable
 fun ExerciseDetailScreen(exerciseId: String, viewModel: ExerciseViewModel = viewModel()) {
@@ -67,7 +68,7 @@ fun ExerciseDetailScreen(exerciseId: String, viewModel: ExerciseViewModel = view
 
     var visible by remember { mutableStateOf(false) }
     LaunchedEffect(Unit) {
-        delay(100) // Small delay to make the animation noticeable
+        delay(100.milliseconds) // Small delay to make the animation noticeable
         visible = true
     }
 
