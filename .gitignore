@@ -1,10 +1,29 @@
-app/build
-app/google-services.json
+# Built application & Gradle outputs
+.gradle/
+build/
+app/build/
 .idea
-.gradle/buildOutputCleanup
 errors-*
-.gradle/9.2.1/checksums
-.gradle/9.2.1/fileChanges
-.gradle/9.2.1/fileHashes
-.gradle/8.14.3/checksums
-app/src/main/res/mipmap-*
+
+# Local configuration files
+local.properties
+.env
+.env.*
+
+# Google Services & Firebase secret config files
+google-services.json
+**/google-services.json
+service-account.json
+**/service-account.json
+*_key.json
+secrets.properties
+
+# Android Keystore files & signing credentials
+*.jks
+*.keystore
+*.p12
+*.pem
+*.crt
+*.der
+*.pk8
+signing.properties
